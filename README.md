@@ -6,7 +6,7 @@ hasil bacaannya tetap bisa aku edit lagi sebelum disimpan soalnya scan kan ga se
 
 pengeluarannya dihitung per bulan. kalau udah ganti bulan mulai dari nol lagi tapi histori setahun ke belakang tetap ada. ada halaman ringkasan juga buat lihat uangnya pergi ke mana aja, rata rata per hari berapa, sama hari paling boros kapan. profile nya ga usah login, nama bio sama foto bisa diganti dari penyimpanan hp.
 
-temanya blob navy peach ada kucing hitamnya. icon aplikasinya juga kucing yang sama lagi megang struk.
+temanya ngikutin mockup blob kucing, latar navy gelap, lembar putih tepinya meleleh, aksen peach, kucing hitam mata besar. icon aplikasinya juga kucing yang sama lagi megang struk.
 
 ## cara build
 
