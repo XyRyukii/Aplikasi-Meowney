@@ -1,0 +1,23 @@
+name: cek-repo
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cek-file:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check important files exist
+        run: |
+          test -f README.md
+          test -f AndroidManifest.xml
+          echo "README.md and AndroidManifest.xml found"
+      - name: Check no keystore files
+        run: |
+          if find . \( -name "*.keystore" -o -name "*.jks" \) | grep -q .; then
+            echo "Keystore file found in repository!"
+            exit 1
+          fi
+          echo "No keystore files found"
