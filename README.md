@@ -1,23 +1,21 @@
 # Meowney
 
-ini aplikasi pencatat keuangan punyaku. jadi kalau aku habis belanja atau bayar sesuatu, tinggal foto struknya atau screenshot pembayaran terus masukin ke aplikasi. nanti nama tokonya, tanggal sama jamnya, totalnya, barangnya, sampai keperluannya buat apa itu kebaca sendiri.
+![Meowney](docs/meowney-introduction-v1.8.jpg)
 
-hasil bacaannya tetap bisa aku edit lagi sebelum disimpan soalnya scan kan ga selamanya bener. kadang kategori makan malah kebaca yang lain, jadi mending dicek dulu baru digeser buat simpan.
+aplikasi pencatat keuangan, tinggal foto struk atau screenshot pembayaran, nama toko, tanggal, total sama barangnya kebaca sendiri. hasilnya masih bisa diedit sebelum disimpan.
 
-pengeluarannya dihitung per bulan. kalau udah ganti bulan mulai dari nol lagi tapi histori setahun ke belakang tetap ada. ada halaman ringkasan juga buat lihat uangnya pergi ke mana aja, rata rata per hari berapa, sama hari paling boros kapan. profile nya ga usah login, nama bio sama foto bisa diganti dari penyimpanan hp.
+pengeluaran dihitung per bulan, histori setahun tetap ada. ada riwayat, ringkasan, ikon brand otomatis, sama cadangan ke Google Spreadsheet. profil ga usah login.
 
-temanya ngikutin mockup blob kucing, latar navy gelap, lembar putih tepinya meleleh, aksen peach, kucing hitam mata besar. icon aplikasinya juga kucing yang sama lagi megang struk.
+## v1.8
 
-## cara build
+- ui/ux baru, tema hijau hutan, tangerine, mint, cream
+- pose kucing beda tiap halaman, logo sama loading baru
+- animasi lebih hidup
+- cadangan spreadsheet login Google sekali klik, panduan di `apps-script/PANDUAN.md`
+- ikon brand otomatis, contoh Starbucks atau Indomaret
 
-butuh JDK 17 sama Android SDK platform 34 dan build tools 34. habis itu jalanin aja ini
+apk ada di [Releases](https://github.com/XyRyukii/Aplikasi-Meowney/releases), versi lama tetap ada di sana.
 
-```
-bash build.sh
-```
+## build
 
-nanti apk nya keluar di folder atasnya. keystore buat tanda tangan ga ikut di repo ini ya, jadi kalau build sendiri nanti dibuatkan keystore baru otomatis sama scriptnya.
-
-## isi foldernya
-
-kode utamanya ada di src, gambar icon di res, font di assets, sama library ML Kit buat baca teks struknya ada di libs-deps. pembaca struknya udah nempel di dalam apk jadi ga perlu unduh data tambahan lagi pas aplikasi dibuka.
+butuh JDK 17, Android SDK 34, terus `bash build.sh`. keystore ga ikut di repo, build sendiri nanti dibuatkan baru.

@@ -5,7 +5,7 @@ export JAVA_HOME="${JAVA_HOME:-$HOME/workspace/tools/android/jdk17}"
 SDK="${ANDROID_SDK_ROOT:-$HOME/workspace/tools/android/sdk}"
 BT="$SDK/build-tools/34.0.0"; ANDROID_JAR="$SDK/platforms/android-34/android.jar"
 export PATH="$JAVA_HOME/bin:$PATH"
-OUT="${1:-../Meowney-v1.5.apk}"; BUILD=build
+OUT="${1:-../Meowney-v1.8.apk}"; BUILD=build
 rm -rf "$BUILD"; mkdir -p "$BUILD/compiled" "$BUILD/classes" "$BUILD/dex" "$BUILD/aar" "$BUILD/apkextra"
 # extract AARs
 for a in libs-deps/*.aar; do n=$(basename "$a" .aar); mkdir -p "$BUILD/aar/$n"; (cd "$BUILD/aar/$n" && unzip -qo "../../../$a"); done
@@ -13,7 +13,7 @@ for a in libs-deps/*.aar; do n=$(basename "$a" .aar); mkdir -p "$BUILD/aar/$n"; 
 "$BT/aapt2" compile --dir res -o "$BUILD/compiled/app.zip"
 RESZIPS="$BUILD/compiled/app.zip"
 for d in "$BUILD"/aar/*/res; do if [ -d "$d" ]; then n=$(basename "$(dirname "$d")"); "$BT/aapt2" compile --dir "$d" -o "$BUILD/compiled/$n.zip" 2>/dev/null || true; [ -f "$BUILD/compiled/$n.zip" ] && RESZIPS="$RESZIPS $BUILD/compiled/$n.zip"; fi; done
-"$BT/aapt2" link -o "$BUILD/unsigned.apk" -I "$ANDROID_JAR" --manifest AndroidManifest.xml $RESZIPS --auto-add-overlay --min-sdk-version 26 --target-sdk-version 34 --version-code 6 --version-name 1.5
+"$BT/aapt2" link -o "$BUILD/unsigned.apk" -I "$ANDROID_JAR" --manifest AndroidManifest.xml $RESZIPS --auto-add-overlay --min-sdk-version 26 --target-sdk-version 34 --version-code 9 --version-name 1.8
 # classpath
 CP="$ANDROID_JAR"; for j in "$BUILD"/aar/*/classes.jar libs-deps/*.jar; do CP="$CP:$j"; done
 find src -name "*.java" > "$BUILD/sources.txt"
