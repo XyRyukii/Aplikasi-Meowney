@@ -1,23 +1,23 @@
-# catatan pengembangan
+# catatan pas bikin meowney
 
-Kesulitan nyata pas bikin Meowney, dicatat biar tidak keulang.
+yg susah2nya aku catet di sini, biar ga keulang lg.
 
 ## background header nabrak isi
 
-Di v1.6 background blob di header nabrak chip filter, tanggal sama kartu pertama kepotong, kelihatan kayak bug. Di v1.8 blob-nya dibuang, diganti header gradasi sama lengkungan halus, isi halaman mulai di bawah lengkungan.
+pas v1.6 background blob di header nabrak chip filter, tanggal sama kartu pertama kepotong. keliatannya kyk bug, ga rapih. di v1.8 blob-nya udh aku buang, ganti header gradasi + lengkungan halus, isinya mulai di bawah lengkungan.
 
-## cadangan spreadsheet tidak bisa 100% otomatis
+## cadangan spreadsheet gabisa 100% otomatis
 
-Login Google buat cadangan butuh Client ID dari akun pengguna sendiri, jadi setup pertama tetap manual sekali. Alurnya sudah dipasang, tapi belum dites end-to-end sampai tersambung. Panduan ada di `apps-script/PANDUAN.md`.
+login google buat cadangan butuh client id dari akun sendiri, jd setup pertama tetep manual sekali. alurnya udh dipasang sih, tp blm aku tes sampe beneran nyambung. panduannya di `apps-script/PANDUAN.md`.
 
 ## ikon brand bukan logo resmi
 
-Brand kedeteksi dari nama toko, ikonnya badge inisial warna brand. Logo resmi tidak di-hotlink biar tetap offline dan tidak kena copyright.
+brand kedeteksi dari nama toko, ikonnya badge inisial warna brand doang. logo resmi ga aku ambil dari internet biar tetep offline sama ga kena copyright.
 
-## data lokal bisa hilang
+## data di hp bisa ilang
 
-Data utama di hp, ganti hp atau app kehapus bisa hilang. Makanya ada cadangan Spreadsheet, restore selalu pakai konfirmasi.
+data utamanya di hp, klo ganti hp/app kehapus bisa ilang. makanya ada cadangan spreadsheet, balikin data jg selalu tanya dlu, ga asal nimpa.
 
-## tes di emulator lambat
+## tes di emulator lambat bgt
 
-Emulator yang dipakai lambat, screenshot loading sering tidak ketangkap dan halaman panjang kadang putih sebentar padahal app jalan. Hasil akhir tetap perlu dicek di hp asli. Install APK dari luar Play Store juga bisa kena peringatan Play Protect, itu normal buat APK sideload.
+emulator yg dipake lambat, screenshot loading sering ga ketangkep, halaman panjang kadang putih sebentar padahal app-nya jalan. hasil akhir tetep harus dicek di hp asli. install apk dari luar play store jg bisa kena peringatan play protect, itu normal sih buat apk sideload.
