@@ -8,11 +8,12 @@ pengeluaran dihitung per bulan, histori setahun tetap ada. ada riwayat, ringkasa
 
 ## v1.8
 
-- ui/ux baru, tema hijau hutan, tangerine, mint, cream
-- pose kucing beda tiap halaman, logo sama loading baru
-- animasi lebih hidup
-- cadangan spreadsheet login Google sekali klik, panduan di `apps-script/PANDUAN.md`
-- ikon brand otomatis, contoh Starbucks atau Indomaret
+- scan struk/screenshot otomatis kecatet
+- sisa uang sebulan
+- riwayat + ikon brand otomatis
+- ringkasan grafik 12 bulan
+- cadangan Spreadsheet login Google, panduan di `apps-script/PANDUAN.md`
+- tanpa login buat pakai, manual juga bisa
 
 apk ada di [Releases](https://github.com/XyRyukii/Aplikasi-Meowney/releases), versi lama tetap ada di sana.
 
